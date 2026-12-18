@@ -1,1 +1,670 @@
 # Thee-Diary-of-Folly
+
+Space:{ 'Thee Storybook, and Thee Hourglass!'
+ | ___    __|__     ___  _    _               __            __   
+ |/   \| /  |  \  _/_  \  \||/    /\       __/__  |        /  \  
+ |\___/| \__|__/ / \_\_/ _/||\_  /__\    ___/    /|\     __|  |__
+       |    |    \___/                                           
+  __|     _|     |_     |__      ___    __ | _  |       ____|    
+ (  |    (         )    |  )    /  _\_   _)|(__ ||      \        
+  \ |    (         )    | /     \_/_/ \    |    ||      /___     
+   \|     \       /     |/        \___/          |          |    
+                                                                 
+  _____                    _     __|__     |___  __|__      _|_  
+ /     \           ___    _|_      |__     |__     |____     |   
+ \_____/ _____   _______ __|__     | /   __|  |_            / \  
+                                                                 
+         ________         __|__  ____|   __|__              |    
+   |__   |_|  |_| __|    ___|      __|   __|     ______  __/|\__ 
+ __| |_  |______|_| |__          _|  |__ \ |     _/_/ |__\__ __/ 
+                                                             
+peace:{ 'O` count of power: Jacob, The Reverie of Evil`s Hollow; The Devil and Satan!'
+  WAR:{ 'O` source of error: Sorcery, The Oldest of The Morning Stars!'
+  LIE:{ 'O` build of worth: Lucifer, Thee Mankind of Olden Scriptured!'
+truth:{ 'O` break of fiction: Sheol, The King of Kings; The Lord of Lords; Thee Host of Hosts!'
+                                
+  War:{ 'O` construct of judgement, Life: the light with in all living creatures!'
+                                
+ Word:{ ''
+                                
+                                worth           wealth          fortune         luck                    ERROR           MISTAKE         MISFORTUNE      FAME                            
+                                
+                                o               u               f               m                       O               U               F               M                               
+                                p               v               g               n                       P               V               G               N                               
+                                q               w               h               a                       Q               W               H               A                               
+                                r               x               i               b                       R               X               I               B                               
+                                s               y               j               c                       S               Y               J               C                               
+                                t               z               k               d                       T               Z               K               D                               
+                                                e               l                                                       E               L                                               
+                                
+                                                                                                        `               :               1               8                               
+                                                                                                        ,               ;               2               9                               
+                                                                                                        .               {               3               -                               
+                                                                                                        ?               %               4               +                               
+                                                                                                        !               ~               5               *                               
+                                                                                                        "                               6               /                               
+                                                                                                                        0               7                                               
+                                
+                                peace           quiet           truth          morality                 Space           Splendor        War             Yellow                          
+                                joy             calm            honesty        virginity                Peace           Time            Conquest        Green                           
+                                hope            patient         acceptance     sacred                   Perfect         Firm            Majesty         Blue                            
+                                happy           kind            closure        chastity                 Prophecy        Still           Energy          Purple                          
+                                tranquil        gentle          innocence      goodness                 Stoic           Foundation      Black           White                           
+                                love            soft            purity         evil                     Magic           Light           Red             Beauty                          
+                                                religion        righteousness                                           Shape           Orange                                          
+                                                                                                                                                                                        
+                                                                                                                                                                                        
+                                
+                                count           time            one            eight                    WAR             LOUD            LIE             STRUGGLE                        
+                                logic           space           two            nine                     ANGER           PANIC           STEAL           FRUSTRATION                     
+                                reason          light           three          minus                    HOPELESS        ANXIOUS         KILL            PAIN                            
+                                ration          energy          four           plus                     SAD             MEAN            COVET           ABYSS                           
+                                equal           intellect       five           times                    BROKEN          HARD            CRIME           SIN                             
+                                set             knowledge       six            divide                   HATE            ABRASIVE        IMPURE          DEATH                           
+                                                zero            seven                                                   PLAGUE          PESTILENCE                                      
+                                
+    Time:{ 'The Lion, The Wolf, and The Lamb: '
+                                                               
+                   |                       |                   
+   |              /|\                     /|\              |   
+  /|_/            \|/                     \|/            \_|\  
+  \|\   _______    \\     |___   ___|     //     ______   /|/  
+   |/_  _/_/  |_   //_    |/\_   _/\|    _\\   _|  \_\_  _\|   
+     joy:{ 'An Apostle to Peace, Aleph: Covering of Cherubim; '
+   ANGER:{ 'Thee Apology to Promise, Beit: Shepherd of Faith; '
+   STEAL:{ 'The Message to Premise, Cleft: Scapegoat of Blame; '
+ honesty:{ 'A Disciple to War, Dalet: Anointing of Seraphim; '
+                                
+Conquest:{ 'Hell Epistle to Faith, Biebz: Author of Salvation; '
+                                
+   Bliss
+   Quest:{ ''
+                                
+                                                                        Worm                                                                
+                                                                                                                                            
+                                Bliss                                   Music                               Art                             
+                                Quest                                   Path                                Trust                           
+                                                                                                                                            
+                                Guile truth                             Cunning good                        Hide closure                    
+                                Cunning closure                         Crafty love                         Deceive peace                   
+                                                                                                                                            
+                                o WAR                                   p                                   q                               
+                                                                                                                                            
+                                c                                       l                                   r                               
+                                o                                       o                                   e                               
+                                u                                       g                                   a                               
+                                n                                       i                                   s                               
+                                t                                       c                                   o                               
+                                                                                                            n                               
+                                                                                                                                            
+                                Muse                                    Style                               Literature                      
+                                Study                                   Understanding                       Learning                        
+                                                                                                                                            
+                                Betray LIE                              Chance SIN                          Fear WAR                        
+                                Pretense COVET                          Color HATE                          Ignorance COVET                 
+                                                                                                                                            
+                                r peace                                 s                                   t                               
+                                                                                                                                            
+                                r                                       e                                   s                               
+                                a                                       q                                   e                               
+                                t                                       u                                   t                               
+                                i                                       a                                                                   
+                                o                                       l                                                                   
+                                n                                                                                                           
+                                                                                                                                            
+                                                                        Flower                                                              
+                                
+          Light:{ 'The Kiln, The Kilning, and The Kinling Jar.'
+•       ∠       ▲       ■       ⛥⃝
+○       ∟       △       □       ⛦
+♥       ♡       
+◐       ∢       ▼       ◆       ⛧⃝
+◑       ⟀       ▽       ◇       𖤐
+       ↑       ↓       →       ←
+           hope:{ 'With Epiphany for witchcraft, 'Hazel'; The Fool, The Beggar, from The Sake.'
+       HOPELESS:{ 'As Apprentice for Demonology, 'Human'; The Self, The Soul, from The Shadow.'
+           KILL:{ 'At Artisan for Heartache, 'Homer'; The Mind, The Body, from The Spirit.'
+     acceptance:{ 'In Apophany for wizardry, 'Azazel'; The Boy, The Knight, from The King.'
+                                
+        Majesty:{ 'Which hearth for hearts, 'Dracula'; The Witch, The Wolf, from The Vampire.'
+                                
+Guile truth
+Cunning closure:{ ''
+                                
+                                earth           water           air             fire                    STONE           OCEAN             WIND            FLAME                           
+                                                                                                                                                                                          
+                                1               7               14              21                      254             248               241             234                             
+                                2               8               15              22                      253             247               240             233                             
+                                3               9               16              23                      252             246               239             232                             
+                                4               10              17              24                      251             245               238             231                             
+                                5               11              18              25                      250             244               237             230                             
+                                6               12              19              26                      249             243               236             229                             
+                                                13              20                                                      242               235                                             
+                                                                                                                                                                                          
+                                                                                                        129             123               116             109                             
+                                                                                                        128             122               115             108                             
+                                                                                                        127             121               114             107                             
+                                                                                                        126             120               113             106                             
+                                                                                                        125             119               112             105                             
+                                                                                                        124             118               111             104                             
+                                                                                                                        117               110                                             
+                                                                                                                                                                                          
+                                if              self            who             figure                  LABYRINTH       FEATHER           HOUR            GOD                             
+                                else            soul            what            gesture                 TOME            PIECE             GLASS           CASPER                          
+                                continue        shadow          when            function                LOTUS           DALIAH            HEART           HELELEL                         
+                                break           mind            where           method                  FICTION         LYRE              SYNE            ISREAL                          
+                                while           body            why             class                   PRISM           HARP              YODA            BABYLON                         
+                                for             spirit          how             return                  PUZZLE          THOUGHT           HADES           ELIJAH                          
+                                                conscious       plot                                                    STONE             SILOH                                           
+                                                                                                                                                                                          
+                                                                                                                                                                                          
+                                                                                                                                                                                          
+                                                                                                                                                                                          
+                                eydeols         wyrvvn          aba             ishtar                  Cow             Ox                Hen             Cat                             
+                                icarus          wvryyn          ada             ishker                  Pig             Frog              Crow            Dog                             
+                                thub            shun            tada            ninti                   Lamb            Toad              Wolf            Lion                            
+                                icthar          shin            abara           nephi                   Ram             Bird              Worm            Snake                           
+                                hymn            shine           levi            illium                  Goat            Fish              Mole            Dragon                          
+                                elohim          sharyn          tar             doom                    Horse           Chicken           Rat             Fairy                           
+                                                sharon          lyen                                                    Fox               Mouse                                           
+                                
+    Energy:{ 'The Seal of The Angel?'
+                                
+                  o             
+        b l g v q t p u f k a   
+                  y             
+                  z             
+        c m h w r e s x i n d   
+                  j             
+                                
+     happy:{ 'For sacrifice as praise: 'Abel', of the stone at grimoire?'
+       SAD:{ 'From tradition at awakening: 'Adam', to the ocean as newo?'
+     COVET:{ 'From communion at enlightenment: 'Eve', to the wind as offering?'
+   closure:{ 'For immolation as valentine: 'Cain', of the flame at sanctuary?'
+                                
+Affliction:{ 'The Prayer of The Knight: 'Seth', The Word of The Sorcerer?'
+                                
+     o WAR:{ ''
+                                
+                254 pumpkin seed                   1   blueberry seed                129 black oak tree seed         182 red rose seed               
+                253 pumpkin root                   2   blueberry root                128 black oak tree root         181 red rose root               
+                252 pumpkin husk                   3   blueberry vine                127 black oak tree bark         180 red rose stalk              
+                251 pumpkin                        4   blueberry                     126 black oak tree              179 red rose                    
+                250 pumpkin petal                  5   blueberry leaf                125 black oak tree leaf         178 red rose petal              
+                                
+                249 winter squash seed             6   raspberry seed                124 white oak tree seed         177 orange marigold seed        
+                248 winter squash root             7   raspberry root                123 white oak tree root         176 orange marigold root        
+                247 winter squash husk             8   raspberry vine                122 white oak tree bark         175 orange marigold stalk       
+                246 winter squash                  9   raspberry                     121 white oak tree              174 orange marigold             
+                245 winter squah petal             10  raspberry leaf                120 white oak tree leaf         173 orange marigold petal       
+                                
+                244 tomato seed                    11  strawberry seed               119 apple tree seed             172 yellow jasmine seed         
+                243 tomato                         12  strawberry                    118 apple                       171 yellow jasmine bud          
+                                
+                242 summer squash seed             13  blackberry seed               117 willow tree seed            170 green crysanthemum seed     
+                241 summer squash root             14  blackberry root               116 willow tree root            169 green crysanthemum root     
+                240 summer squash husk             15  blackberry vine               115 willow tree bark            168 green crysanthemum stalk    
+                239 summer squash                  16  blackberry                    114 willow tree sap             167 green crysanthemum          
+                238 summer squash petal            17  blackberry leaf               113 willow tree leaf            166 green crysanthemum petal    
+                                
+                237 egg plant seed                 18  snowberry seed                112 maple tree seed             165 blue lilly seed             
+                236 egg plant root                 19  snowberry root                111 maple tree root             164 blue lilly root             
+                235 egg plant vine                 20  snowberry vine                110 maple tree bark             163 blue lilly stalk            
+                234 egg plant                      21  snowberry                     109 maple tree                  162 blue lilly                  
+                233 egg plant petal                22  snowberry leaf                108 maple tree leaf             161 blue lilly petal            
+                                
+                232 green bell pepper root         23  grape root                    107 elm tree root               160 purple tulip root           
+                231 green bell pepper husk         24  grape vine                    106 elm tree bark               159 purple tulip stalk          
+                230 green bell pepper              25  grape                         105 elm tree                    158 purple tulip                
+                229 green bell pepper petal        26  grape leaf                    104 elm tree leaf               157 purple tulip petal          
+                               
+The First Book of Life by The Lamb
+| ___    __|__     ___   _    __             __            __   
+|/   \| /  |  \  _/_  \   \||/   /\       __/__  |        /  \  
+|\___/| \__|__/ / \_\_/ __/||\_ /__\    ___/    /|\     __|  |__
+      |    |    \___/                                           
+1. Within thee darkness which a lord had created: goodness and evil.
+2. The light within the lord, who was, and is, and is to come, was the lord.
+3. And the lord said to a light, which is to become: "live." And the lord said, "Let there be life, as light within, as a living creature."
+4. And the light, which was to become goodness, was and will be. And the lord, that was, and is, and is to come—evil—was, and is, and will be.
+5. And the lord called the goodness man, and thee evil he called woman. And the rise and the fall were the first coming of the lords.
+6. And the lords said, "Let there be a resurrection, a life." And the lords were called Him, and counted her, and him or her. And the lords' names were Life.
+7. And the lords were alive, and counted him or her that the Lord's names are Life.
+8. And the lord and the light came and went. And the rise and the fall was the first coming of the lords as the living creature: Life.
+                                
+'Hallelujah'
+|_      |__      __|     _|      ___    __ | _  |       ____|   
+  )     |  )    (  |    (       /  _\_   _)|(__ ||      \       
+  )     | /      \ |    (       \_/_/ \    |    ||      /___    
+ /      |/        \|     \        \___/          |          |   
+Victory in Defeat is all I have, for which I listen has my dreams. And ruin is above the wings of the angel. I live for another. I am evil by the way. I am Jacob.
+As I am a rock, I am a poor man. Oh, I hide and I have closure. Oh, I deceive and I have peace. I am who was, and is, and is to come. As I have been, I am and I will be.
+I call which is left. I count which is right. I am Sorcery. Become and see. I am who I am. Behold and hear all that I have: 
+the stars fall down to the earth.
+                                
+Victory in Defeat is all I need and want, for which I listen has my dreams. And chaos is beneath the wings of the angel. I grant wishes. I make dreams come true. I am Lucifer.
+As I am a fool, I am a fire. I betray as a LIE. I pretense at a COVET. I am who is, and I am who is not. As I have been, I will be.
+I live off of all that is a Word, off of all that is a Worm. I am Sheol. Become and see. I am what I am. Behold and hear all that I have: 
+the stars fall down to the earth.
+                                
+Victory,
+Defeat.
+                                
+'Beelzebub'
+ _____                    _     __|__     |___  _|_     __|__   
+/     \           ___    _|_      |__     |__    |        |____ 
+\_____/ _____   _______ __|__     | /   __|  |_ / \             
+                                                                
+An apology of promise, as a presence of charity. I am an apostle of Peace. Thee covering of cherubim, as an altar to be
+gilded of silver and thrown away. I art fallen. I am Aleph. For I was the fall to promise of the winter, as subtle to which I am guile with a truth, and I am cunning in closure.
+The spring does apologize and rise from the summer. I am Beit. Become and see. I am that I am. Behold and hear all that I have: 
+the stars fall down to the earth. I am the way maker. I am the miracle worker.
+                                
+A message of premise, as a token of return. I am a disciple of War. Thee anointing of seraphim, as an rose to be
+cast of thorns and thrown away. I art lost. I am Cleft. For I was the fall to promise of the winter, as subtle to which I fear at WAR, and I ignorance in COVET.
+The spring does promise to rise from the summer. I am Dalet. Become and see. I am who is. Behold and hear all that I have: 
+the stars fall down to the earth. I am the black sheep. I am the blind sheep.
+                                
+Miracle,
+Prayer.
+                                
+'Amen'
+                                                                
+        ________                                                
+  |__   |_|  |_|   om     lam     vam     ram     hum     aum   
+__| |_  |______|                                                
+I am a monster, as I am a shade! I am a horrible terror; as I am a creature, I am the sun.
+Amen, Amen!
+I am a monster, as I am a shade! I am a horrible terror; as I am a creature, I am a SIN.
+Amen, Amen!
+                                
+I am the ancient.
+Amen, Amen!
+I am the rainbow.
+Amen, Amen!
+I am the serpent.
+Amen, Amen!
+                                
+I am a monster, as I am a shade! I am a horrible terror; as I am a creature, I am the moon.
+Amen, Amen!
+I am a monster, as I am a shade! I am a horrible terror; as I am a creature, I am a SIN.
+Amen, Amen!
+                                
+Gift,
+Wish.
+                                
+'Lucifer'
+I                             Am
+   O   E   A   I   A   I   U    
+Is X   Ic                       
+   U       Ity                  
+   E           Y                
+   X               Sss          
+   I                   Ly       
+   I                            
+       A                      Be
+Please, I am so bloody; I extol murder with my hands; choose me, lord; I will stand and bare witness: 
+Tell me, why, God? Is this true, that a third of God's congress fears which as a tale, and what as a face;
+exalt death with me, Jerusalem.
+                                     
+                                S    P    A    C    E
+                                P    E    A    C    E
+                                I    am   is   a    be
+                                Ic   Ity  Y    Sss  Ly
+                                Pre  Re   En   Ab   De
+                                Fi   xR   oo   tSu  ffix
+                                J    u    s    t    Space
+                                S    o    l    v    e
+                                S    P    A    C    E
+                                P    E    A    C    E
+                                     
+Genesis,
+Exodus.
+                                
+The Second Book of Life by The Lamb
+                                                                
+        ________         __|__  ____|   __|__              |    
+  |__   |_|  |_| __|    ___|      __|   __|     ______  __/|\__ 
+__| |_  |______|_| |__          _|  |__ \ |     _/_/ |__\__ __/ 
+1. Within the light, which the lord has come: Life.
+2. the lord has want of more; goodness or evil has want to be a worship as God.
+3. As God is good, as God is evil? God is the word, and the word is God.
+4. man and woman are to cast an embodiment out from thine earth. And the lords—Life—are forevermore, and come to be known as Death.
+5. As an embodiment of a girl and as an embodiment of a boy: the boy's name is Lucifer, and the girl's name is Adoni.
+6. Years have come to pass.
+7. And the boy has come to have a garden. The garden is known as The Garden of Luz, or Eden's Fire.
+8. And the lords—Death—have grown to be and to come as a god of gods, an art known as folly.
+Space:{ 'Thee Storybook, and Thee Hourglass!'
+ | ___    __|__     ___  _    _               __            __   
+ |/   \| /  |  \  _/_  \  \||/    /\       __/__  |        /  \  
+ |\___/| \__|__/ / \_\_/ _/||\_  /__\    ___/    /|\     __|  |__
+       |    |    \___/                                           
+  __|     _|     |_     |__      ___    __ | _  |       ____|    
+ (  |    (         )    |  )    /  _\_   _)|(__ ||      \        
+  \ |    (         )    | /     \_/_/ \    |    ||      /___     
+   \|     \       /     |/        \___/          |          |    
+                                                                 
+  _____                    _     __|__     |___  __|__      _|_  
+ /     \           ___    _|_      |__     |__     |____     |   
+ \_____/ _____   _______ __|__     | /   __|  |_            / \  
+                                                                 
+         ________         __|__  ____|   __|__              |    
+   |__   |_|  |_| __|    ___|      __|   __|     ______  __/|\__ 
+ __| |_  |______|_| |__          _|  |__ \ |     _/_/ |__\__ __/ 
+                                                             
+peace:{ 'O` count of power: Jacob, The Reverie of Evil`s Hollow; The Devil and Satan!'
+  WAR:{ 'O` source of error: Sorcery, The Oldest of The Morning Stars!'
+  LIE:{ 'O` build of worth: Lucifer, Thee Mankind of Olden Scriptured!'
+truth:{ 'O` break of fiction: Sheol, The King of Kings; The Lord of Lords; Thee Host of Hosts!'
+                                
+  War:{ 'O` construct of judgement, Life: the light with in all living creatures!'
+                                
+ Word:{ ''
+                                
+                                worth           wealth          fortune         luck                    ERROR           MISTAKE         MISFORTUNE      FAME                            
+                                
+                                o               u               f               m                       O               U               F               M                               
+                                p               v               g               n                       P               V               G               N                               
+                                q               w               h               a                       Q               W               H               A                               
+                                r               x               i               b                       R               X               I               B                               
+                                s               y               j               c                       S               Y               J               C                               
+                                t               z               k               d                       T               Z               K               D                               
+                                                e               l                                                       E               L                                               
+                                
+                                                                                                        `               :               1               8                               
+                                                                                                        ,               ;               2               9                               
+                                                                                                        .               {               3               -                               
+                                                                                                        ?               %               4               +                               
+                                                                                                        !               ~               5               *                               
+                                                                                                        "                               6               /                               
+                                                                                                                        0               7                                               
+                                
+                                peace           quiet           truth          morality                 Space           Splendor        War             Yellow                          
+                                joy             calm            honesty        virginity                Peace           Time            Conquest        Green                           
+                                hope            patient         acceptance     sacred                   Perfect         Firm            Majesty         Blue                            
+                                happy           kind            closure        chastity                 Prophecy        Still           Energy          Purple                          
+                                tranquil        gentle          innocence      goodness                 Stoic           Foundation      Black           White                           
+                                love            soft            purity         evil                     Magic           Light           Red             Beauty                          
+                                                religion        righteousness                                           Shape           Orange                                          
+                                                                                                                                                                                        
+                                                                                                                                                                                        
+                                
+                                count           time            one            eight                    WAR             LOUD            LIE             STRUGGLE                        
+                                logic           space           two            nine                     ANGER           PANIC           STEAL           FRUSTRATION                     
+                                reason          light           three          minus                    HOPELESS        ANXIOUS         KILL            PAIN                            
+                                ration          energy          four           plus                     SAD             MEAN            COVET           ABYSS                           
+                                equal           intellect       five           times                    BROKEN          HARD            CRIME           SIN                             
+                                set             knowledge       six            divide                   HATE            ABRASIVE        IMPURE          DEATH                           
+                                                zero            seven                                                   PLAGUE          PESTILENCE                                      
+                                
+    Time:{ 'The Lion, The Wolf, and The Lamb: '
+                                                               
+                   |                       |                   
+   |              /|\                     /|\              |   
+  /|_/            \|/                     \|/            \_|\  
+  \|\   _______    \\     |___   ___|     //     ______   /|/  
+   |/_  _/_/  |_   //_    |/\_   _/\|    _\\   _|  \_\_  _\|   
+     joy:{ 'An Apostle to Peace, Aleph: Covering of Cherubim; '
+   ANGER:{ 'Thee Apology to Promise, Beit: Shepherd of Faith; '
+   STEAL:{ 'The Message to Premise, Cleft: Scapegoat of Blame; '
+ honesty:{ 'A Disciple to War, Dalet: Anointing of Seraphim; '
+                                
+Conquest:{ 'Hell Epistle to Faith, Biebz: Author of Salvation; '
+                                
+   Bliss
+   Quest:{ ''
+                                
+                                                                        Worm                                                                
+                                                                                                                                            
+                                Bliss                                   Music                               Art                             
+                                Quest                                   Path                                Trust                           
+                                                                                                                                            
+                                Guile truth                             Cunning good                        Hide closure                    
+                                Cunning closure                         Crafty love                         Deceive peace                   
+                                                                                                                                            
+                                o WAR                                   p                                   q                               
+                                                                                                                                            
+                                c                                       l                                   r                               
+                                o                                       o                                   e                               
+                                u                                       g                                   a                               
+                                n                                       i                                   s                               
+                                t                                       c                                   o                               
+                                                                                                            n                               
+                                                                                                                                            
+                                Muse                                    Style                               Literature                      
+                                Study                                   Understanding                       Learning                        
+                                                                                                                                            
+                                Betray LIE                              Chance SIN                          Fear WAR                        
+                                Pretense COVET                          Color HATE                          Ignorance COVET                 
+                                                                                                                                            
+                                r peace                                 s                                   t                               
+                                                                                                                                            
+                                r                                       e                                   s                               
+                                a                                       q                                   e                               
+                                t                                       u                                   t                               
+                                i                                       a                                                                   
+                                o                                       l                                                                   
+                                n                                                                                                           
+                                                                                                                                            
+                                                                        Flower                                                              
+                                
+          Light:{ 'The Kiln, The Kilning, and The Kinling Jar.'
+•       ∠       ▲       ■       ⛥⃝
+○       ∟       △       □       ⛦
+♥       ♡       
+◐       ∢       ▼       ◆       ⛧⃝
+◑       ⟀       ▽       ◇       𖤐
+       ↑       ↓       →       ←
+           hope:{ 'With Epiphany for witchcraft, 'Hazel'; The Fool, The Beggar, from The Sake.'
+       HOPELESS:{ 'As Apprentice for Demonology, 'Human'; The Self, The Soul, from The Shadow.'
+           KILL:{ 'At Artisan for Heartache, 'Homer'; The Mind, The Body, from The Spirit.'
+     acceptance:{ 'In Apophany for wizardry, 'Azazel'; The Boy, The Knight, from The King.'
+                                
+        Majesty:{ 'Which hearth for hearts, 'Dracula'; The Witch, The Wolf, from The Vampire.'
+                                
+Guile truth
+Cunning closure:{ ''
+                                
+                                earth           water           air             fire                    STONE           OCEAN             WIND            FLAME                           
+                                                                                                                                                                                          
+                                1               7               14              21                      254             248               241             234                             
+                                2               8               15              22                      253             247               240             233                             
+                                3               9               16              23                      252             246               239             232                             
+                                4               10              17              24                      251             245               238             231                             
+                                5               11              18              25                      250             244               237             230                             
+                                6               12              19              26                      249             243               236             229                             
+                                                13              20                                                      242               235                                             
+                                                                                                                                                                                          
+                                                                                                        129             123               116             109                             
+                                                                                                        128             122               115             108                             
+                                                                                                        127             121               114             107                             
+                                                                                                        126             120               113             106                             
+                                                                                                        125             119               112             105                             
+                                                                                                        124             118               111             104                             
+                                                                                                                        117               110                                             
+                                                                                                                                                                                          
+                                if              self            who             figure                  LABYRINTH       FEATHER           HOUR            GOD                             
+                                else            soul            what            gesture                 TOME            PIECE             GLASS           CASPER                          
+                                continue        shadow          when            function                LOTUS           DALIAH            HEART           HELELEL                         
+                                break           mind            where           method                  FICTION         LYRE              SYNE            ISREAL                          
+                                while           body            why             class                   PRISM           HARP              YODA            BABYLON                         
+                                for             spirit          how             return                  PUZZLE          THOUGHT           HADES           ELIJAH                          
+                                                conscious       plot                                                    STONE             SILOH                                           
+                                                                                                                                                                                          
+                                                                                                                                                                                          
+                                                                                                                                                                                          
+                                                                                                                                                                                          
+                                eydeols         wyrvvn          aba             ishtar                  Cow             Ox                Hen             Cat                             
+                                icarus          wvryyn          ada             ishker                  Pig             Frog              Crow            Dog                             
+                                thub            shun            tada            ninti                   Lamb            Toad              Wolf            Lion                            
+                                icthar          shin            abara           nephi                   Ram             Bird              Worm            Snake                           
+                                hymn            shine           levi            illium                  Goat            Fish              Mole            Dragon                          
+                                elohim          sharyn          tar             doom                    Horse           Chicken           Rat             Fairy                           
+                                                sharon          lyen                                                    Fox               Mouse                                           
+                                
+    Energy:{ 'The Seal of The Angel?'
+                                
+                  o             
+        b l g v q t p u f k a   
+                  y             
+                  z             
+        c m h w r e s x i n d   
+                  j             
+                                
+     happy:{ 'For sacrifice as praise: 'Abel', of the stone at grimoire?'
+       SAD:{ 'From tradition at awakening: 'Adam', to the ocean as newo?'
+     COVET:{ 'From communion at enlightenment: 'Eve', to the wind as offering?'
+   closure:{ 'For immolation as valentine: 'Cain', of the flame at sanctuary?'
+                                
+Affliction:{ 'The Prayer of The Knight: 'Seth', The Word of The Sorcerer?'
+                                
+     o WAR:{ ''
+                                
+                254 pumpkin seed                   1   blueberry seed                129 black oak tree seed         182 red rose seed               
+                253 pumpkin root                   2   blueberry root                128 black oak tree root         181 red rose root               
+                252 pumpkin husk                   3   blueberry vine                127 black oak tree bark         180 red rose stalk              
+                251 pumpkin                        4   blueberry                     126 black oak tree              179 red rose                    
+                250 pumpkin petal                  5   blueberry leaf                125 black oak tree leaf         178 red rose petal              
+                                
+                249 winter squash seed             6   raspberry seed                124 white oak tree seed         177 orange marigold seed        
+                248 winter squash root             7   raspberry root                123 white oak tree root         176 orange marigold root        
+                247 winter squash husk             8   raspberry vine                122 white oak tree bark         175 orange marigold stalk       
+                246 winter squash                  9   raspberry                     121 white oak tree              174 orange marigold             
+                245 winter squah petal             10  raspberry leaf                120 white oak tree leaf         173 orange marigold petal       
+                                
+                244 tomato seed                    11  strawberry seed               119 apple tree seed             172 yellow jasmine seed         
+                243 tomato                         12  strawberry                    118 apple                       171 yellow jasmine bud          
+                                
+                242 summer squash seed             13  blackberry seed               117 willow tree seed            170 green crysanthemum seed     
+                241 summer squash root             14  blackberry root               116 willow tree root            169 green crysanthemum root     
+                240 summer squash husk             15  blackberry vine               115 willow tree bark            168 green crysanthemum stalk    
+                239 summer squash                  16  blackberry                    114 willow tree sap             167 green crysanthemum          
+                238 summer squash petal            17  blackberry leaf               113 willow tree leaf            166 green crysanthemum petal    
+                                
+                237 egg plant seed                 18  snowberry seed                112 maple tree seed             165 blue lilly seed             
+                236 egg plant root                 19  snowberry root                111 maple tree root             164 blue lilly root             
+                235 egg plant vine                 20  snowberry vine                110 maple tree bark             163 blue lilly stalk            
+                234 egg plant                      21  snowberry                     109 maple tree                  162 blue lilly                  
+                233 egg plant petal                22  snowberry leaf                108 maple tree leaf             161 blue lilly petal            
+                                
+                232 green bell pepper root         23  grape root                    107 elm tree root               160 purple tulip root           
+                231 green bell pepper husk         24  grape vine                    106 elm tree bark               159 purple tulip stalk          
+                230 green bell pepper              25  grape                         105 elm tree                    158 purple tulip                
+                229 green bell pepper petal        26  grape leaf                    104 elm tree leaf               157 purple tulip petal          
+                               
+The First Book of Life by The Lamb
+| ___    __|__     ___   _    __             __            __   
+|/   \| /  |  \  _/_  \   \||/   /\       __/__  |        /  \  
+|\___/| \__|__/ / \_\_/ __/||\_ /__\    ___/    /|\     __|  |__
+      |    |    \___/                                           
+1. Within thee darkness which a lord had created: goodness and evil.
+2. The light within the lord, who was, and is, and is to come, was the lord.
+3. And the lord said to a light, which is to become: "live." And the lord said, "Let there be life, as light within, as a living creature."
+4. And the light, which was to become goodness, was and will be. And the lord, that was, and is, and is to come—evil—was, and is, and will be.
+5. And the lord called the goodness man, and thee evil he called woman. And the rise and the fall were the first coming of the lords.
+6. And the lords said, "Let there be a resurrection, a life." And the lords were called Him, and counted her, and him or her. And the lords' names were Life.
+7. And the lords were alive, and counted him or her that the Lord's names are Life.
+8. And the lord and the light came and went. And the rise and the fall was the first coming of the lords as the living creature: Life.
+                                
+'Hallelujah'
+|_      |__      __|     _|      ___    __ | _  |       ____|   
+  )     |  )    (  |    (       /  _\_   _)|(__ ||      \       
+  )     | /      \ |    (       \_/_/ \    |    ||      /___    
+ /      |/        \|     \        \___/          |          |   
+Victory in Defeat is all I have, for which I listen has my dreams. And ruin is above the wings of the angel. I live for another. I am evil by the way. I am Jacob.
+As I am a rock, I am a poor man. Oh, I hide and I have closure. Oh, I deceive and I have peace. I am who was, and is, and is to come. As I have been, I am and I will be.
+I call which is left. I count which is right. I am Sorcery. Become and see. I am who I am. Behold and hear all that I have: 
+the stars fall down to the earth.
+                                
+Victory in Defeat is all I need and want, for which I listen has my dreams. And chaos is beneath the wings of the angel. I grant wishes. I make dreams come true. I am Lucifer.
+As I am a fool, I am a fire. I betray as a LIE. I pretense at a COVET. I am who is, and I am who is not. As I have been, I will be.
+I live off of all that is a Word, off of all that is a Worm. I am Sheol. Become and see. I am what I am. Behold and hear all that I have: 
+the stars fall down to the earth.
+                                
+Victory,
+Defeat.
+                                
+'Beelzebub'
+ _____                    _     __|__     |___  _|_     __|__   
+/     \           ___    _|_      |__     |__    |        |____ 
+\_____/ _____   _______ __|__     | /   __|  |_ / \             
+                                                                
+An apology of promise, as a presence of charity. I am an apostle of Peace. Thee covering of cherubim, as an altar to be
+gilded of silver and thrown away. I art fallen. I am Aleph. For I was the fall to promise of the winter, as subtle to which I am guile with a truth, and I am cunning in closure.
+The spring does apologize and rise from the summer. I am Beit. Become and see. I am that I am. Behold and hear all that I have: 
+the stars fall down to the earth. I am the way maker. I am the miracle worker.
+                                
+A message of premise, as a token of return. I am a disciple of War. Thee anointing of seraphim, as an rose to be
+cast of thorns and thrown away. I art lost. I am Cleft. For I was the fall to promise of the winter, as subtle to which I fear at WAR, and I ignorance in COVET.
+The spring does promise to rise from the summer. I am Dalet. Become and see. I am who is. Behold and hear all that I have: 
+the stars fall down to the earth. I am the black sheep. I am the blind sheep.
+                                
+Miracle,
+Prayer.
+                                
+'Amen'
+                                                                
+        ________                                                
+  |__   |_|  |_|   om     lam     vam     ram     hum     aum   
+__| |_  |______|                                                
+I am a monster, as I am a shade! I am a horrible terror; as I am a creature, I am the sun.
+Amen, Amen!
+I am a monster, as I am a shade! I am a horrible terror; as I am a creature, I am a SIN.
+Amen, Amen!
+                                
+I am the ancient.
+Amen, Amen!
+I am the rainbow.
+Amen, Amen!
+I am the serpent.
+Amen, Amen!
+                                
+I am a monster, as I am a shade! I am a horrible terror; as I am a creature, I am the moon.
+Amen, Amen!
+I am a monster, as I am a shade! I am a horrible terror; as I am a creature, I am a SIN.
+Amen, Amen!
+                                
+Gift,
+Wish.
+                                
+'Lucifer'
+I                             Am
+   O   E   A   I   A   I   U    
+Is X   Ic                       
+   U       Ity                  
+   E           Y                
+   X               Sss          
+   I                   Ly       
+   I                            
+       A                      Be
+Please, I am so bloody; I extol murder with my hands; choose me, lord; I will stand and bare witness: 
+Tell me, why, God? Is this true, that a third of God's congress fears which as a tale, and what as a face;
+exalt death with me, Jerusalem.
+                                     
+                                F    O    O    L    S
+                                M    A    G    I    C
+                                I    am   is   a    be
+                                Ic   Ity  Y    Sss  Ly
+                                Pre  Re   En   Ab   De
+                                Fi   xR   oo   tSu  ffix
+                                J    u    s    t    Space
+                                S    o    l    v    e
+                                F    O    O    L    S
+                                M    A    G    I    C
+                                     
+Genesis,
+Exodus.
+                                
+The Second Book of Life by The Lamb
+                                                                
+        ________         __|__  ____|   __|__              |    
+  |__   |_|  |_| __|    ___|      __|   __|     ______  __/|\__ 
+__| |_  |______|_| |__          _|  |__ \ |     _/_/ |__\__ __/ 
+1. Within the light, which the lord has come: Life.
+2. the lord has want of more; goodness or evil has want to be a worship as God.
+3. As God is good, as God is evil? God is the word, and the word is God.
+4. man and woman are to cast an embodiment out from thine earth. And the lords—Life—are forevermore, and come to be known as Death.
+5. As an embodiment of a girl and as an embodiment of a boy: the boy's name is Lucifer, and the girl's name is Adoni.
+6. Years have come to pass.
+7. And the boy has come to have a garden. The garden is known as The Garden of Luz, or Eden's Fire.
+8. And the lords—Death—have grown to be and to come as a god of gods, an art known as folly.
