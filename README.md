@@ -257,12 +257,12 @@ Defeat.
                                                                 
 An apology of promise, as a presence of charity. I am an apostle of Peace. Thee covering of cherubim, as an altar to be
 gilded of silver and thrown away. I art fallen. I am Aleph. For I was the fall to promise of the winter, as subtle to which I am guile with a truth, and I am cunning in closure.
-The spring does apologize and rise from the summer. I am Beit. Become and see. I am that I am. Behold and hear all that I have: 
+The summer does apologize and rise from the spring. I am Beit. Become and see. I am that I am. Behold and hear all that I have: 
 the stars fall down to the earth. I am the way maker. I am the miracle worker.
                                 
 A message of premise, as a token of return. I am a disciple of War. Thee anointing of seraphim, as an rose to be
 cast of thorns and thrown away. I art lost. I am Cleft. For I was the fall to promise of the winter, as subtle to which I fear at WAR, and I ignorance in COVET.
-The spring does promise to rise from the summer. I am Dalet. Become and see. I am who is. Behold and hear all that I have: 
+The summer does promise to rise from the spring. I am Dalet. Become and see. I am who is. Behold and hear all that I have: 
 the stars fall down to the earth. I am the black sheep. I am the blind sheep.
                                 
 Miracle,
@@ -591,12 +591,12 @@ Defeat.
                                                                 
 An apology of promise, as a presence of charity. I am an apostle of Peace. Thee covering of cherubim, as an altar to be
 gilded of silver and thrown away. I art fallen. I am Aleph. For I was the fall to promise of the winter, as subtle to which I am guile with a truth, and I am cunning in closure.
-The spring does apologize and rise from the summer. I am Beit. Become and see. I am that I am. Behold and hear all that I have: 
+The summer does apologize and rise from the spring. I am Beit. Become and see. I am that I am. Behold and hear all that I have: 
 the stars fall down to the earth. I am the way maker. I am the miracle worker.
                                 
 A message of premise, as a token of return. I am a disciple of War. Thee anointing of seraphim, as an rose to be
 cast of thorns and thrown away. I art lost. I am Cleft. For I was the fall to promise of the winter, as subtle to which I fear at WAR, and I ignorance in COVET.
-The spring does promise to rise from the summer. I am Dalet. Become and see. I am who is. Behold and hear all that I have: 
+The summer does promise to rise from the spring. I am Dalet. Become and see. I am who is. Behold and hear all that I have: 
 the stars fall down to the earth. I am the black sheep. I am the blind sheep.
                                 
 Miracle,
