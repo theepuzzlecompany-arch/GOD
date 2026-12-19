@@ -27,7 +27,7 @@ truth:{ 'O` break of fiction: Sheol, The King of Kings; The Lord of Lords; Thee 
                                 
  Word:{ ''
                                 
-                                worth           wealth          fortune         luck                    ERROR           MISTAKE         MISFORTUNE      FAME                            
+                                worth           wealth          fortune         luck                    ERROR           MISTAKE         MISFORTUNE      FLAW                            
                                 
                                 o               u               f               m                       O               U               F               M                               
                                 p               v               g               n                       P               V               G               N                               
@@ -361,7 +361,7 @@ truth:{ 'O` break of fiction: Sheol, The King of Kings; The Lord of Lords; Thee 
                                 
  Word:{ ''
                                 
-                                worth           wealth          fortune         luck                    ERROR           MISTAKE         MISFORTUNE      FAME                            
+                                worth           wealth          fortune         luck                    ERROR           MISTAKE         MISFORTUNE      FLAW                            
                                 
                                 o               u               f               m                       O               U               F               M                               
                                 p               v               g               n                       P               V               G               N                               
