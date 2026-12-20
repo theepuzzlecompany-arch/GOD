@@ -44,3 +44,11 @@ Your Earthly vehicle, could contain the stars!
 ..
 
 right, right, right, right.
+
+..
+..
+
+A bad apple would have spoiled the bunch!
+
+..
+..
