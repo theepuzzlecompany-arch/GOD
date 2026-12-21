@@ -103,3 +103,8 @@ Which is Be, -CAUSE; frog and toad are friends, when frog and frog could be frie
 ..
 
 God & The Safest.
+
+..
+..
+
+That is MY Friend.
