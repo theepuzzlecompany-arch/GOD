@@ -93,18 +93,26 @@ We'll have a gay old time
 ..
 ..
 
-Hecate & Satan.
-Yes!
+Hecate & Satan
+Yes
 Not John & Mary
 Not Joseph & Mary
-Which is Be, -CAUSE; frog and toad are friends, when frog and frog could be friends, and toad and toad could be friends!
+Which is Be, -CAUSE; frog and toad are friends, when frog and frog could be friends, and toad and toad could be friends
 
 ..
 ..
 
-God & The Safest.
+God & The Safest
 
 ..
 ..
 
-That is MY Friend.
+That is MY Friend
+
+..
+..
+
+The Fruits picked themselves
+
+..
+..
