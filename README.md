@@ -1,2 +1,1 @@
-spell
-craft
+spellcraft
