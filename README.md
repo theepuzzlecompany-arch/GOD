@@ -1,2 +1,2 @@
-Spell
-Craft
+spell
+craft
