@@ -1,4 +1,5 @@
 Technical Reference: Transistors
+
 Vocabulary Reference: NLP -NATURAL LANGUAGE PROCESSING
 
 o; symmetrical object; negative channel metal oxide field effect transistor; in-series wired AND; NLP Simple Subject; a memory cell.
