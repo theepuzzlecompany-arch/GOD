@@ -1,3 +1,5 @@
+Does P verse NP? Are you feeling happy, now?
+
 o; symmetrical object; negative channel metal oxide field effect transistor; in-series wired AND; NLP Simple Subject; a memory cell.
 p; symmetrical orient; PNP bipolar junction transistor; in-series wired AND; NLP Direct Object; a memory cell.
 q; symmetrical orient; NPN bipolar junction transistor; in-series wired AND; NLP Indirect Object; a memory cell.
