@@ -97,3 +97,6 @@ D; Euclidean geometric d reflective object orient; negative channel junction fie
 /; Euclidean geometric d reflective object orient; negative channel junction field effect transistor; parallel wired OR; Prepositional Phrase; an instruction case.
 
 https://www.youtube.com/watch?v=XBNZxfGUBaE&list=RDHj2vU2nr5Jw&index=3
+
+诶 The burning bush is a famous event in the Hebrew Bible/Old Testament (Exodus 3) and the Quran in which God speaks to Moses from a bush on Mount Horeb that blazes with fire without being consumed
+
